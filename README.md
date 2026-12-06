@@ -71,4 +71,4 @@ On a clean setup, the local user database starts empty. To register the initial 
 
 ## Credits
 
-The original B-2024 academic submission at Universidad de los Andes was built as a team project with classmates from the Programming 2 course ([original group repository](https://github.com/Ula-projects/MiniTienda)). This repository contains my independent 2026 bug-fix and stabilization update for portfolio purposes.
+The original B-2024 academic submission at Universidad de los Andes was built as a team project with classmates from the Programming 2 course. This repository contains my independent 2026 bug-fix and stabilization update for portfolio purposes.
