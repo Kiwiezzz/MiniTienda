@@ -71,4 +71,4 @@ Al ejecutar la aplicación por primera vez en limpio, la base local de usuarios 
 
 ## Créditos
 
-La entrega académica original del semestre B-2024 en la Universidad de los Andes se desarrolló en equipo junto a compañeros de la asignatura Programación 2 ([repositorio grupal original](https://github.com/Ula-projects/MiniTienda)). Este repositorio recoge la depuración y estabilización independiente realizada en 2026 para portafolio.
+La entrega académica original del semestre B-2024 en la Universidad de los Andes se desarrolló en equipo junto a compañeros de la asignatura Programación 2. Este repositorio recoge la depuración y estabilización independiente realizada en 2026 para portafolio.
