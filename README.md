@@ -4,6 +4,16 @@
 
 Desktop point-of-sale, inventory management, and invoicing system built with C# and Windows Forms on .NET 8. It is tailored to Venezuelan retail billing rules, supporting dual-currency pricing in US dollars and Venezuelan bolívares, VAT (IVA) exemptions, tax withholding, IGTF calculation, and PDF invoice generation.
 
+## Screenshots
+
+![Home dashboard and exchange rate](./assets/screenshots/dashboard.png)
+
+| Sign-in | Inventory management |
+| :---: | :---: |
+| ![Sign-in window](./assets/screenshots/login.png) | ![Inventory table](./assets/screenshots/inventory.png) |
+| **Point-of-sale cart (VES conversion & withholding)** | **Checkout & PDF invoicing (USD + IVA + IGTF)** |
+| ![Point-of-sale cart](./assets/screenshots/pos-cart.png) | ![Checkout and invoicing](./assets/screenshots/invoicing.png) |
+
 ## Project background
 
 The first version of this system was developed during the B-2024 semester as a course project for Programming 2 in the Systems Engineering program at Universidad de los Andes (ULA). In 2026, I revisited the codebase with AI assistance to fix currency and session bugs, strengthen input and stock validation, and stabilize the inventory, user management, and invoicing workflows.

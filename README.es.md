@@ -4,6 +4,16 @@
 
 Sistema de escritorio para punto de venta, control de inventario y facturación desarrollado en C# con Windows Forms sobre .NET 8. Está adaptado al esquema comercial venezolano, con manejo simultáneo de precios en dólares y bolívares, cálculo de IVA, exenciones, retenciones fiscales e IGTF, y emisión de facturas en PDF.
 
+## Capturas de pantalla
+
+![Panel principal y tasa de cambio](./assets/screenshots/dashboard.png)
+
+| Inicio de sesión | Gestión de inventario |
+| :---: | :---: |
+| ![Ventana de inicio de sesión](./assets/screenshots/login.png) | ![Tabla de inventario](./assets/screenshots/inventory.png) |
+| **Carrito de venta (conversión a Bs. y retención)** | **Facturación fiscal en PDF (USD + IVA + IGTF)** |
+| ![Carrito de venta](./assets/screenshots/pos-cart.png) | ![Ventana de facturación](./assets/screenshots/invoicing.png) |
+
 ## Contexto del proyecto
 
 La primera versión de este sistema se desarrolló durante el semestre B-2024 como proyecto de la asignatura Programación 2 de Ingeniería de Sistemas en la Universidad de los Andes (ULA). En 2026 retomé el código base con asistencia de herramientas de inteligencia artificial para depurar errores de cálculo y sesión, reforzar las validaciones de datos y estabilizar el flujo completo de inventario, usuarios y facturación.
